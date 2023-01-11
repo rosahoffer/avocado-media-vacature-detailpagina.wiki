@@ -15,7 +15,8 @@ Voor het ontwerpen van de vacature-detailpagina ben ik eerst met de hand gaan sc
 
 Na het uitwerken van de schetsen met de hand, ben ik digitaal aan de slag gegaan om de bouwfase voor mij makkelijker te maken. Deze schetsen heb ik gemaakt in Figma. 
 
-<img width="1188" alt="Schermafbeelding 2023-01-11 om 21 59 11" src="https://user-images.githubusercontent.com/112861375/211917934-65cca0d9-4a47-47b9-8de6-0f473cc00179.png">
+![VB-SCHETS-AVOCADOMEDIA-FIGMA](https://user-images.githubusercontent.com/112861375/211919404-f2101c43-fb27-442c-a572-246de0a9995a.png)
+
 
 
 ### Bouwen
