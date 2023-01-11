@@ -9,7 +9,11 @@ Voor het analyseren van deze taak heb ik een briefing gekregen van mijn opdracht
 
 ***
 
+* **Hand-schetsen**
+
 Voor het ontwerpen van de vacature-detailpagina ben ik eerst met de hand gaan schetsen om mijn idee uit te werken. Dit heb ik gedaan op het formaat van Mobile-First. Hierna heb ik deze gekopieerd om er een breakdown-schets van te maken. Hier heb ik mijn basis HTML en CSS-structuur omschreven. 
+
+* **Digitale-schetsen**
 
 Na het uitwerken van de schetsen met de hand, ben ik digitaal aan de slag gegaan om de bouwfase voor mij makkelijker te maken. Deze schetsen heb ik gemaakt in Figma.
 
