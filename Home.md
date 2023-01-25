@@ -1,1 +1,1 @@
-Welcome to the the-startup-responsive-interactieve-website wiki!
+Welcome to the avocado-media-vacature-detailpagina wiki!
